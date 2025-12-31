@@ -1,6 +1,6 @@
 # Assemble LLaVA HF
 
-Assemble a complete LLaVA-1.5-7b model from Vicuna, CLIP, and pretrained projector weights in HuggingFace-compatible safetensors format.
+Assemble a complete **pretrained** LLaVA-1.5-7b model (before SFT using llava-665k) in "Improved Baselines with Visual Instruction Tuning", from Vicuna, CLIP, and pretrained projector weights in HuggingFace-compatible safetensors format.
 
 ## Features
 
